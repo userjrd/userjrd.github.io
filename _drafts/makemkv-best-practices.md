@@ -13,22 +13,28 @@ In order to physically rip Blu-rays I ordered an LG WH16NS60 to put in my deskto
 
 The bright side of this is that there are so many good movies and shows that have already been created and are available on disc. eBay, Marketplace, or Goodwill are all great for finding cheap physical media that are just waiting for you to go find them! So on the off chance you decide to follow in my footsteps I wanted to record some tips and tricks I’ve found helpful. 
 
-## Issue 1: Movies Scrambled or Episodes Out of Order
+## Issue 1: Correct Drive Firmware
+
+## Issue 2: Movies Scrambled or Episodes Out of Order
 
 The first issue I ran into when ripping movies was tricky because I didn’t notice until they were already uploaded to my server. Certain movies would seem to be fine but then halfway through the movie I would notice that certain scenes would be out of order. 
 
-- Inception or John Wick
+- Now You See Me (about 900 different playlists)
 - understanding `.m2ts` and `.mpls` file structures
 - using VLC and ProcMon to find the correct playlists
 - recording playlist number to file
+  - Preferences < General < Expert mode (on)
+  - Preferences < Advanced (`{NAME1}{-:CMNT1}{-:DT}{title:+DFLT}{_s:SN}{_t:N2}`)
 
-## Issue 2: Movies Fail to Save
+## Issue 3: Movies Fail to Save
 - Avatar Last Airbender
 - run MakeMKV as admin
-- restart MakeMKV
+- or restart MakeMKV
 
 ## Bonus 1: Windows PowerTools Are Your Friend
 - PowerRename makes naming TV episodes so much easier
+  - re = `.*`
+  - `S01E${start=2;increment=1;padding=2}`
 
  
 
